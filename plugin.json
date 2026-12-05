@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "school-feeds-mcp",
+  "version": "0.1.0",
+  "description": "Read locally exported Brightwheel and ParentSquare school email and calendar files over MCP.",
+  "author": { "name": "ishank26", "url": "https://github.com/ishank26" },
+  "repository": "https://github.com/ishank26/school-feeds-mcp",
+  "license": "MIT",
+  "keywords": ["hermes", "mcp", "school", "calendar", "email"]
+}

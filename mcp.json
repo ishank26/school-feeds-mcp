@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "school_feeds": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["--no-config", "run", "--locked", "--script", "${PLUGIN_ROOT}/server.py"],
+      "cwd": "${PLUGIN_DATA}"
+    }
+  }
+}
