@@ -1,0 +1,29 @@
+[project]
+name = "school-connect-live-mcp"
+version = "0.1.0"
+description = "Demo-only, synthetic school-feed MCP and connection UI"
+requires-python = ">=3.12"
+dependencies = [
+  "mcp>=1.30,<2",
+  "httpx>=0.28,<1",
+  "pydantic>=2.11,<3",
+  "starlette>=0.46,<2",
+  "uvicorn>=0.34,<1",
+]
+
+[project.optional-dependencies]
+test = ["anyio>=4.7,<5", "pytest>=8.3,<9"]
+
+[project.scripts]
+school-connect-live-mcp = "school_connect_live_mcp.app:main"
+school-connect-synthetic-check = "school_connect_live_mcp.harness:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+
+[tool.uv]
+package = true
